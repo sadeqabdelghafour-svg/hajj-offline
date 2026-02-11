@@ -1,0 +1,6 @@
+
+{
+  "name": "Hajj Management System - Abdelghafour Sadiq",
+  "description": "A comprehensive offline-capable management application for Hajj pilgrims, featuring secure login, pilgrim profiles, reporting, and Excel exports.",
+  "requestFramePermissions": ["camera"]
+}
